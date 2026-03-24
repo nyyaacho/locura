@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ProductosApplication<productos-service-simple>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.gaming.productos.ProductosApplication",
+            "projectName": "productos-service-simple",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
